@@ -18,31 +18,24 @@
 
 <br />
 
-<!-- Selected Work (2 Featured Cards) -->
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://pic-aura-ai.netlify.app/">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/project-1.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./cards/light/project-1.svg" />
-          <img alt="01 PicAura AI" src="./cards/dark/project-1.svg" width="100%" />
-        </picture>
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://rajahere.vercel.app">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/project-2.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./cards/light/project-2.svg" />
-          <img alt="02 Leyercaud" src="./cards/dark/project-2.svg" width="100%" />
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
-
-<br />
+<!-- Selected Work (2 Featured Cards — Borderless Side-by-Side) -->
+<p align="center">
+  <a href="https://pic-aura-ai.netlify.app/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/project-1.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./cards/light/project-1.svg" />
+      <img alt="01 PicAura AI" src="./cards/dark/project-1.svg" width="49%" />
+    </picture>
+  </a>
+  &nbsp;
+  <a href="https://rajahere.vercel.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/project-2.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./cards/light/project-2.svg" />
+      <img alt="02 Leyercaud" src="./cards/dark/project-2.svg" width="49%" />
+    </picture>
+  </a>
+</p>
 
 <!-- Minimal Connect Row -->
 <p align="center">
