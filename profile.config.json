@@ -1,14 +1,18 @@
 {
   "username": "Rajagopalrj001",
   "handle": "Rajagopal R",
-  "eyebrow": "FULL-STACK DEVELOPER · BACKEND · SECURITY BY DESIGN",
+  "eyebrow": "FULL-STACK DEVELOPER  ·  BACKEND  ·  SECURITY BY DESIGN",
   "role": "Junior Web Developer @ Bonfring · Coimbatore, IN",
-  "pills": ["React · Next.js", "Node.js · MongoDB", "OJS 3.5 · CSP / Helmet"],
+  "stackLine": "React · Next.js · Node.js · MongoDB · OJS 3.5 · CSP / Helmet",
+  "focusTitle": "End-to-End Web Apps & Secure APIs",
   "projects": [
     {
       "num": "01",
       "name": "PicAura AI",
-      "desc": "AI image generator backed by inference APIs & Cloudflare Workers.",
+      "descLines": [
+        "AI image generator backed by inference APIs & Cloudflare",
+        "Workers."
+      ],
       "tech": "React.js · Cloudflare Workers · AI APIs",
       "cta": "LIVE APP ↗",
       "url": "https://pic-aura-ai.netlify.app/"
@@ -16,29 +20,31 @@
     {
       "num": "02",
       "name": "Leyercaud",
-      "desc": "Full-stack hotel operations system with 4-role RBAC & MongoDB.",
+      "descLines": [
+        "Full-stack hotel operations system with 4-role RBAC &",
+        "MongoDB."
+      ],
       "tech": "React 19 · Node.js · MongoDB · Zod",
       "cta": "PORTFOLIO ↗",
       "url": "https://rajahere.vercel.app"
     }
   ],
   "links": [
-    { "id": "portfolio", "label": "Portfolio", "url": "https://rajahere.vercel.app" },
+    { "id": "portfolio", "label": "Portfolio ↗", "url": "https://rajahere.vercel.app" },
     { "id": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/rajagopalrj" },
     { "id": "instagram", "label": "Instagram", "url": "https://www.instagram.com/rajaa.here/" },
     { "id": "email", "label": "rajagopalrj001@gmail.com", "url": "mailto:rajagopalrj001@gmail.com" }
   ],
   "sampleStats": {
-    "commits": 420,
-    "repos": 22,
-    "stars": 19,
-    "longestStreak": 18,
+    "commits": 1,
+    "repos": 12,
+    "stars": 0,
+    "longestStreak": 2,
     "languages": [
-      { "name": "JavaScript", "pct": 44 },
-      { "name": "TypeScript", "pct": 18 },
-      { "name": "CSS", "pct": 16 },
-      { "name": "PHP", "pct": 12 },
-      { "name": "Java", "pct": 10 }
+      { "name": "JavaScript", "pct": 61 },
+      { "name": "CSS", "pct": 34 },
+      { "name": "HTML", "pct": 2 },
+      { "name": "Python", "pct": 2 }
     ]
   }
 }

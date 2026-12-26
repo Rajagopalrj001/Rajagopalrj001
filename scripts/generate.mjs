@@ -10,29 +10,32 @@ const config = JSON.parse(
 
 const THEMES = {
   dark: {
-    card: '#10120E',
-    surface: '#161A13',
-    border: '#242A20',
-    ink: '#F4F6F0',
-    muted: '#949C8E',
-    accent: '#BAEE0E',
-    accentSoft: 'rgba(186, 238, 14, 0.14)',
-    accentInk: '#0F110D',
-    rings: ['#181D15', '#1E251A', '#29351B', '#3E5218'],
-    langs: ['#BAEE0E', '#7BE01C', '#38BDF8', '#A78BFA', '#FB923C'],
+    ink: '#F0F6FC',
+    muted: '#8B949E',
+    dim: '#6E7681',
+    line: '#262C36',
+    accent: '#8CE619',
+    accentText: '#86C825',
+    accentInk: '#0D1117',
+    langs: ['#8CE619', '#97C678', '#E05D44', '#4B74B9', '#A78BFA'],
   },
   light: {
-    card: '#F6F7F3',
-    surface: '#FFFFFF',
-    border: '#E0E3DA',
     ink: '#0F110D',
-    muted: '#565C52',
-    accent: '#BAEE0E',
-    accentSoft: 'rgba(186, 238, 14, 0.28)',
+    muted: '#57606A',
+    dim: '#6E7781',
+    line: '#D8DEE4',
+    accent: '#92E819',
+    accentText: '#4D7C0F',
     accentInk: '#0F110D',
-    rings: ['#EFF1EA', '#EAECE4', '#E3E8D8', '#D8EB9C'],
-    langs: ['#5E8000', '#79C418', '#0284C7', '#7C3AED', '#EA580C'],
+    langs: ['#5E8000', '#7AB33C', '#D94F36', '#2563EB', '#7C3AED'],
   },
+};
+
+const SHORT_LANG = {
+  JavaScript: 'JS',
+  TypeScript: 'TS',
+  Python: 'Py',
+  Batchfile: 'Bat',
 };
 
 function esc(s) {
@@ -93,10 +96,8 @@ async function fetchLiveStats(username) {
     const totalBytes = [...langMap.values()].reduce((a, b) => a + b, 0) || 1;
     const topLangs = [...langMap.entries()]
       .sort((a, b) => b[1] - a[1])
-      .slice(0, 5)
+      .slice(0, 4)
       .map(([name, size]) => ({ name, pct: Math.max(1, Math.round((size / totalBytes) * 100)) }));
-    const sum = topLangs.reduce((a, l) => a + l.pct, 0);
-    if (topLangs.length && sum !== 100) topLangs[0].pct = Math.max(1, topLangs[0].pct + (100 - sum));
 
     const days = (user.contributionsCollection?.contributionCalendar?.weeks || []).flatMap(
       (w) => w.contributionDays || []
@@ -127,144 +128,133 @@ async function fetchLiveStats(username) {
   }
 }
 
-function wrap(w, h, t, styles, body) {
+function wrapTransparent(w, h, styles, body) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" fill="none">
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
     .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
     ${styles}
   </style>
-  <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="18" fill="${t.card}" stroke="${t.border}" />
   ${body}
 </svg>`;
 }
 
-// 1. Minimal Editorial Hero (mirrors portfolio hero: lime highlight, clean layout)
-function renderHero(t) {
-  const w = 850;
-  const h = 216;
-  const pills = config.pills
-    .map((p, i) => {
-      const px = 32 + i * 168;
-      return `
-        <rect x="${px}" y="164" width="158" height="28" rx="14" fill="${t.surface}" stroke="${t.border}" />
-        <text x="${px + 79}" y="182" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="${t.ink}">${esc(p)}</text>`;
+// 1. Transparent Editorial Top Canvas (Hero + Hairline Focus / Repos Split)
+function renderTop(t, stats) {
+  const w = 860;
+  const h = 322;
+  const langs = (stats.languages || config.sampleStats.languages).slice(0, 4);
+  const totalPct = langs.reduce((a, l) => a + l.pct, 0) || 100;
+
+  const barX = 454;
+  const barW = 398;
+  let bx = barX;
+  const barSegments = langs
+    .map((l, i) => {
+      const segW = Math.max(8, (l.pct / totalPct) * barW - 2);
+      const rx = i === 0 || i === langs.length - 1 ? 3 : 1;
+      const rect = `<rect x="${bx.toFixed(1)}" y="276" width="${segW.toFixed(1)}" height="6.5" rx="${rx}" fill="${t.langs[i % t.langs.length]}" />`;
+      bx += segW + 2;
+      return rect;
     })
     .join('');
+
+  const langText = langs
+    .map((l) => `${SHORT_LANG[l.name] || l.name} ${l.pct}%`)
+    .join('  ·  ');
 
   const styles = `
     @keyframes dotPulse {
-      0%, 100% { opacity: 0.45; }
+      0%, 100% { opacity: 0.5; }
       50% { opacity: 1; }
     }
-    .dot { animation: dotPulse 2.4s ease-in-out infinite; }
+    .dot { animation: dotPulse 2.6s ease-in-out infinite; }
   `;
 
   const body = `
-    <!-- Editorial Copy -->
-    <rect class="dot" x="32" y="28" width="8" height="8" rx="2" fill="${t.accent}" />
-    <text x="48" y="36" class="mono" font-size="10.5" font-weight="700" fill="${t.muted}" letter-spacing="1.1">${esc(config.eyebrow)}</text>
+    <!-- Eyebrow -->
+    <rect class="dot" x="2" y="11" width="7" height="7" rx="1.5" fill="${t.accent}" />
+    <text x="17" y="18.5" class="mono" font-size="11" font-weight="600" fill="${t.accentText}" letter-spacing="0.9">${esc(config.eyebrow)}</text>
 
-    <text x="32" y="76" class="sans" font-size="30" font-weight="800" fill="${t.ink}" letter-spacing="-0.6">Building fast,</text>
-    <rect x="30" y="86" width="132" height="36" rx="8" fill="${t.accent}" />
-    <text x="96" y="113" text-anchor="middle" class="sans" font-size="29" font-weight="800" fill="${t.accentInk}" letter-spacing="-0.6">reliable</text>
-    <text x="174" y="113" class="sans" font-size="30" font-weight="800" fill="${t.ink}" letter-spacing="-0.6">web software.</text>
+    <!-- Display Headline -->
+    <text x="0" y="74" class="sans" font-size="44" font-weight="800" fill="${t.ink}" letter-spacing="-1.2">Building fast,</text>
+    <rect x="284" y="34" width="174" height="49" rx="2" fill="${t.accent}" />
+    <text x="371" y="73" text-anchor="middle" class="sans" font-size="43" font-weight="800" fill="${t.accentInk}" letter-spacing="-1.2">reliable</text>
+    <text x="0" y="122" class="sans" font-size="44" font-weight="800" fill="${t.ink}" letter-spacing="-1.2">web software.</text>
 
-    <text x="32" y="146" class="sans" font-size="13.5" fill="${t.muted}">${esc(config.handle)}  ·  ${esc(config.role)}</text>
-    ${pills}
+    <!-- Subtitle & Inline Mono Stack -->
+    <text x="0" y="158" class="sans" font-size="14.5" fill="${t.muted}">${esc(config.handle)}  ·  ${esc(config.role)}</text>
+    <text x="0" y="191" class="mono" font-size="12" fill="${t.accentText}" letter-spacing="0.2">${esc(config.stackLine)}</text>
+
+    <!-- Hairline Split: Focus | Repos & Languages -->
+    <line x1="0" y1="216" x2="${w}" y2="216" stroke="${t.line}" stroke-width="1" />
+    <line x1="430" y1="216" x2="430" y2="${h}" stroke="${t.line}" stroke-width="1" />
+
+    <!-- Left: Focus -->
+    <text x="0" y="242" class="mono" font-size="10.5" font-weight="600" fill="${t.dim}" letter-spacing="0.9">FOCUS</text>
+    <text x="0" y="268" class="sans" font-size="16" font-weight="700" fill="${t.ink}">${esc(config.focusTitle)}</text>
+
+    <!-- Right: Repos & Languages -->
+    <text x="454" y="242" class="mono" font-size="10.5" font-weight="600" fill="${t.dim}" letter-spacing="0.9">REPOS &amp; LANGUAGES</text>
+    <text x="454" y="266" class="sans" font-size="16" font-weight="700" fill="${t.ink}">${esc(stats.repos)} Public Repos</text>
+    ${barSegments}
+    <text x="454" y="302" class="mono" font-size="11" fill="${t.muted}">${esc(langText)}</text>
+
+    <!-- Bottom Hairline -->
+    <line x1="0" y1="${h - 0.5}" x2="${w}" y2="${h - 0.5}" stroke="${t.line}" stroke-width="1" />
   `;
 
-  return wrap(w, h, t, styles, body);
+  return wrapTransparent(w, h, styles, body);
 }
 
-// 2. Compact Editorial Metrics Strip + Slim Language Bar (1 sleek card)
-function renderMetrics(t, stats) {
-  const w = 850;
-  const h = 138;
-  const cols = [
-    { label: 'COMMITS (1Y)', val: stats.commits },
-    { label: 'PUBLIC REPOS', val: stats.repos },
-    { label: 'STARS EARNED', val: stats.stars },
-    { label: 'LONGEST STREAK', val: `${stats.longestStreak}d` },
-  ];
+// 2. Transparent Hairline Project Cell (430 x 128 each, flush side-by-side)
+function renderProject(t, proj, isLeft) {
+  const w = 430;
+  const h = 128;
+  const px = isLeft ? 0 : 24;
+  const rightX = isLeft ? w - 24 : w;
 
-  const colW = (w - 64) / 4;
-  const metricCells = cols
-    .map((c, i) => {
-      const x = 32 + i * colW;
-      const divider =
-        i < cols.length - 1
-          ? `<line x1="${x + colW - 12}" y1="22" x2="${x + colW - 12}" y2="66" stroke="${t.border}" />`
-          : '';
-      return `
-        <text x="${x}" y="34" class="mono" font-size="10" font-weight="700" fill="${t.muted}" letter-spacing="1">${esc(c.label)}</text>
-        <text x="${x}" y="62" class="sans" font-size="24" font-weight="800" fill="${t.ink}">${esc(c.val)}</text>
-        ${divider}`;
-    })
+  const desc = (proj.descLines || [])
+    .map((line, i) => `<text x="${px}" y="${58 + i * 19}" class="sans" font-size="12.5" fill="${t.muted}">${esc(line)}</text>`)
     .join('');
 
-  const barW = w - 64;
-  let bx = 32;
-  let segments = '';
-  let legend = '';
-  let lx = 32;
-  const langs = stats.languages.slice(0, 5);
-
-  langs.forEach((l, i) => {
-    const segW = Math.max(8, (l.pct / 100) * barW - 3);
-    const color = t.langs[i % t.langs.length];
-    segments += `<rect x="${bx.toFixed(1)}" y="84" width="${segW.toFixed(1)}" height="8" rx="4" fill="${color}" />`;
-    bx += segW + 3;
-
-    legend += `<circle cx="${lx + 4}" cy="112" r="4" fill="${color}" />`;
-    legend += `<text x="${lx + 14}" y="116" class="mono" font-size="11" fill="${t.ink}">${esc(l.name)} <tspan fill="${t.muted}">${l.pct}%</tspan></text>`;
-    lx += 156;
-  });
+  const divider = isLeft
+    ? `<line x1="${w - 0.5}" y1="0" x2="${w - 0.5}" y2="${h}" stroke="${t.line}" stroke-width="1" />`
+    : '';
 
   const body = `
-    ${metricCells}
-    ${segments}
-    ${legend}
+    <text x="${px}" y="30" class="mono" font-size="12" font-weight="700" fill="${t.accentText}">${esc(proj.num)}</text>
+    <text x="${px + 26}" y="30" class="sans" font-size="16" font-weight="700" fill="${t.ink}">${esc(proj.name)}</text>
+    <text x="${rightX}" y="29" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="${t.dim}" letter-spacing="0.6">${esc(proj.cta)}</text>
+    ${desc}
+    <text x="${px}" y="106" class="mono" font-size="11" fill="${t.dim}">${esc(proj.tech)}</text>
+    ${divider}
+    <line x1="0" y1="${h - 0.5}" x2="${w}" y2="${h - 0.5}" stroke="${t.line}" stroke-width="1" />
   `;
 
-  return wrap(w, h, t, '', body);
-}
-
-// 3. Minimal Editorial Project Card (2 side-by-side)
-function renderProject(t, proj) {
-  const w = 418;
-  const h = 132;
-  const body = `
-    <rect x="22" y="20" width="26" height="20" rx="5" fill="${t.accent}" />
-    <text x="35" y="34" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="${t.accentInk}">${esc(proj.num)}</text>
-    <text x="58" y="35" class="sans" font-size="16" font-weight="700" fill="${t.ink}">${esc(proj.name)}</text>
-    <text x="${w - 22}" y="34" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="${t.muted}">${esc(proj.cta)}</text>
-    <text x="22" y="68" class="sans" font-size="12.5" fill="${t.muted}">${esc(proj.desc)}</text>
-    <line x1="22" y1="88" x2="${w - 22}" y2="88" stroke="${t.border}" />
-    <text x="22" y="111" class="mono" font-size="10.5" fill="${t.ink}">${esc(proj.tech)}</text>
-  `;
-  return wrap(w, h, t, '', body);
+  return wrapTransparent(w, h, '', body);
 }
 
 async function main() {
   const live = await fetchLiveStats(config.username);
   const stats = live || { isLive: false, ...config.sampleStats };
 
-  // Clean old cards directory so unused SVGs are removed
   const cardsRoot = path.join(ROOT, 'cards');
   if (fs.existsSync(cardsRoot)) fs.rmSync(cardsRoot, { recursive: true, force: true });
 
   for (const [mode, theme] of Object.entries(THEMES)) {
     const outDir = path.join(cardsRoot, mode);
     fs.mkdirSync(outDir, { recursive: true });
-    fs.writeFileSync(path.join(outDir, 'hero.svg'), renderHero(theme));
-    fs.writeFileSync(path.join(outDir, 'metrics.svg'), renderMetrics(theme, stats));
+    fs.writeFileSync(path.join(outDir, 'top.svg'), renderTop(theme, stats));
     config.projects.slice(0, 2).forEach((proj, idx) => {
-      fs.writeFileSync(path.join(outDir, `project-${idx + 1}.svg`), renderProject(theme, proj));
+      fs.writeFileSync(
+        path.join(outDir, `project-${idx + 1}.svg`),
+        renderProject(theme, proj, idx === 0)
+      );
     });
   }
 
-  console.log(`Generated minimal editorial profile cards (${stats.isLive ? 'live' : 'sample'})`);
+  console.log(`Generated transparent hairline profile SVGs (${stats.isLive ? 'live' : 'sample'})`);
 }
 
 main();
