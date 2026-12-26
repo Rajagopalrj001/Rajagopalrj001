@@ -1,0 +1,82 @@
+{
+  "username": "Rajagopalrj001",
+  "displayName": "RAJAGOPAL",
+  "fullName": "Rajagopal R",
+  "role": "Full-Stack Developer · Junior Web Dev @ Bonfring",
+  "location": "Coimbatore, Tamil Nadu, India",
+  "coreStack": "React · Next.js · Node.js · MongoDB",
+  "aboutCommits": [
+    { "hash": "a1f09c2", "tag": "role:", "text": "Junior Web Developer @ Bonfring Technology Solutions" },
+    { "hash": "b7e42d1", "tag": "stack:", "text": "Full-stack apps with React.js, Next.js, Node.js & MongoDB" },
+    { "hash": "c3d88a4", "tag": "arch:", "text": "REST APIs, DB design, RBAC & OJS 3.5 publishing workflows" },
+    { "hash": "d9a15f0", "tag": "sec:", "text": "CSP, Helmet headers, Zod validation, JWT & rate limiting" },
+    { "hash": "e4c60b8", "tag": "mindset:", "text": "Building maintainable, secure, production-ready software" }
+  ],
+  "stack": [
+    { "name": "JavaScript", "badge": "JS", "category": "Language" },
+    { "name": "TypeScript", "badge": "TS", "category": "Language" },
+    { "name": "React.js", "badge": "RE", "category": "Frontend" },
+    { "name": "Next.js", "badge": "NX", "category": "Frontend" },
+    { "name": "Node.js", "badge": "ND", "category": "Backend" },
+    { "name": "Express.js", "badge": "EX", "category": "Backend" },
+    { "name": "MongoDB", "badge": "MG", "category": "Database" },
+    { "name": "MySQL", "badge": "SQ", "category": "Database" },
+    { "name": "Tailwind", "badge": "TW", "category": "Styling" },
+    { "name": "Cloudflare", "badge": "CF", "category": "Infra" },
+    { "name": "OJS 3.5", "badge": "OJ", "category": "CMS / XML" },
+    { "name": "Linux & Git", "badge": "GT", "category": "DevOps" }
+  ],
+  "projects": [
+    {
+      "num": "01",
+      "name": "PicAura AI",
+      "desc": "AI image generator backed by inference APIs & Cloudflare Workers",
+      "tech": "React · Cloudflare Workers · AI APIs",
+      "url": "https://pic-aura-ai.netlify.app/"
+    },
+    {
+      "num": "02",
+      "name": "Leyercaud",
+      "desc": "Hotel operations platform with 4-role RBAC & atomic settlements",
+      "tech": "React 19 · Node.js · MongoDB · Zod",
+      "url": "https://github.com/Rajagopalrj001"
+    },
+    {
+      "num": "03",
+      "name": "Portfolio",
+      "desc": "Editorial full-stack developer portfolio with Security by Design",
+      "tech": "React · Vite · CSS · CSP",
+      "url": "https://github.com/Rajagopalrj001/Portfolio"
+    },
+    {
+      "num": "04",
+      "name": "Rajagopalrj001",
+      "desc": "Self-building GitHub profile README crafted out of SVG squares",
+      "tech": "Node.js · SVG Animations · Actions",
+      "url": "https://github.com/Rajagopalrj001/Rajagopalrj001"
+    }
+  ],
+  "links": [
+    { "id": "github", "label": "GitHub", "handle": "@Rajagopalrj001", "url": "https://github.com/Rajagopalrj001" },
+    { "id": "linkedin", "label": "LinkedIn", "handle": "in/rajagopalrj", "url": "https://www.linkedin.com/in/rajagopalrj" },
+    { "id": "instagram", "label": "Instagram", "handle": "@rajaa.here", "url": "https://www.instagram.com/rajaa.here/" },
+    { "id": "email", "label": "Email", "handle": "rajagopal0106", "url": "mailto:rajagopal0106@gmail.com" }
+  ],
+  "sampleStats": {
+    "commits": 420,
+    "prs": 38,
+    "issues": 24,
+    "stars": 19,
+    "repos": 22,
+    "longestStreak": 18,
+    "currentStreak": 5,
+    "languages": [
+      { "name": "JavaScript", "pct": 42 },
+      { "name": "TypeScript", "pct": 16 },
+      { "name": "CSS", "pct": 15 },
+      { "name": "PHP", "pct": 11 },
+      { "name": "HTML", "pct": 10 },
+      { "name": "Java", "pct": 6 }
+    ]
+  }
+}

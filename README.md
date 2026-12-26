@@ -1,105 +1,142 @@
-# 💫 About Me:
-👋 Hi, I'm **Rajagopal R (Raja)** — a **MERN Stack & Full-Stack Developer** from Coimbatore, India.  
-I build fast, scalable full-stack web software guided by **Security by Design** and a **Zero-Trust Model** from day one.
+<div align="center">
 
-🔭 **Currently Working On:**
-- Building scalable full-stack web applications as a **Junior Web Developer @ Bonfring Technology Solutions** *(promoted from Web Developer Intern)*.
-- Strengthening problem-solving & DSA in **Java** alongside modern **React 19 / Next.js** architectures.
+<!-- 01 / HEADER: 40x40 Square Portrait + Animated Contribution-Graph Name -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/header.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./cards/light/header.svg" />
+  <img alt="Rajagopal R — Full-Stack Developer" src="./cards/dark/header.svg" width="100%" />
+</picture>
 
-👯 **Looking to Collaborate On:**
-- Scalable **MERN Stack** & **Next.js** web applications.
-- Security-hardened full-stack systems (RBAC, transactional integrity, Zero-Trust frontends).
-- AI-powered web tools & edge-routed apps using **Cloudflare Workers**.
+<br />
 
-🌱 **Currently Exploring:**
-- Advanced **Next.js**, **TypeScript**, and full-stack system design.
-- **Security by Design**, OWASP best practices, CSP Level 3, and automated testing.
+<!-- 02 / ABOUT: Animated git log --graph -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/about.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./cards/light/about.svg" />
+  <img alt="About Rajagopal — git log graph" src="./cards/dark/about.svg" width="100%" />
+</picture>
 
-💬 **Ask Me About:**
-- **MERN Stack** (`MongoDB`, `Express.js`, `React.js`, `Node.js`) & **Next.js**.
-- Role-based workflows, MongoDB transactions, Zod validation, and API design.
-- Debugging, performance optimization, and frontend security.
+<br />
 
-🎓 **Education & Background:**
-- **B.Tech in Information Technology** — SNS Institutions *(2021 – 2025)*
-- Previously **Technical Supervisor @ MINDFULAI** *(Apr 2023 – Mar 2025)*
-- Certified: *Enterprise Design Thinking Practitioner* · *Accenture Software Engineering*
+<!-- 03 / TECH STACK: Flipping Tool Blocks -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/stack.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./cards/light/stack.svg" />
+  <img alt="Tech Stack" src="./cards/dark/stack.svg" width="100%" />
+</picture>
 
-⚡ **Motto:**
-> *"Life is all about learning."*
+<br />
 
----
+<!-- 04 / GITHUB STATS: Dropping Block Towers -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/stats.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./cards/light/stats.svg" />
+  <img alt="GitHub Stats" src="./cards/dark/stats.svg" width="100%" />
+</picture>
 
-## 🚀 Featured Projects:
+<br />
 
-- **[PicAura AI — Image Generator](https://pic-aura-ai.netlify.app/)**  
-  AI-powered web app for generating and sharing custom images, backed by AI inference APIs and low-latency **Cloudflare Workers** edge functions.  
-  `React.js` · `JavaScript` · `Cloudflare Workers` · `AI APIs`
+<!-- 05 / LANGUAGES: 100 Squares (1 Square = 1%) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/languages.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./cards/light/languages.svg" />
+  <img alt="Languages Breakdown" src="./cards/dark/languages.svg" width="100%" />
+</picture>
 
-- **Leyercaud** *(Private Production App)*  
-  Full-stack hotel operations platform unifying quotations, room inventory, receipt-verified payments, refunds, and 4-role RBAC workflows with MongoDB transactions, JWT revocation, and `.xlsx` reporting.  
-  `React 19` · `Tailwind CSS` · `Node.js` · `Express.js` · `MongoDB` · `Zod` · `ExcelJS`
+<br />
 
----
+<!-- 06 / STREAK: 52-Week Contribution Graph + Longest Streak -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/streak.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./cards/light/streak.svg" />
+  <img alt="Contribution Streak" src="./cards/dark/streak.svg" width="100%" />
+</picture>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajagopalrj)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rajaa.here/)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajagopalrj001@gmail.com)
+<br />
 
----
+<!-- 07 / PROJECTS: 4 Clickable Cards -->
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://pic-aura-ai.netlify.app/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/project-1.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./cards/light/project-1.svg" />
+          <img alt="01 PicAura AI" src="./cards/dark/project-1.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Rajagopalrj001">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/project-2.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./cards/light/project-2.svg" />
+          <img alt="02 Leyercaud" src="./cards/dark/project-2.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Rajagopalrj001/Portfolio">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/project-3.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./cards/light/project-3.svg" />
+          <img alt="03 Portfolio" src="./cards/dark/project-3.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Rajagopalrj001/Rajagopalrj001">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/project-4.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./cards/light/project-4.svg" />
+          <img alt="04 Rajagopalrj001" src="./cards/dark/project-4.svg" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
-## 💻 Tech Stack:
+<br />
 
-### Languages:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=plastic&logo=postgresql&logoColor=white)
+<!-- 08 / LINKS: Clickable Social & Contact Buttons -->
+<p align="center">
+  <a href="https://github.com/Rajagopalrj001">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/link-github.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./cards/light/link-github.svg" />
+      <img alt="GitHub" src="./cards/dark/link-github.svg" width="24%" />
+    </picture>
+  </a>
+  <a href="https://www.linkedin.com/in/rajagopalrj">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/link-linkedin.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./cards/light/link-linkedin.svg" />
+      <img alt="LinkedIn" src="./cards/dark/link-linkedin.svg" width="24%" />
+    </picture>
+  </a>
+  <a href="https://www.instagram.com/rajaa.here/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/link-instagram.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./cards/light/link-instagram.svg" />
+      <img alt="Instagram" src="./cards/dark/link-instagram.svg" width="24%" />
+    </picture>
+  </a>
+  <a href="mailto:rajagopal0106@gmail.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/link-email.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./cards/light/link-email.svg" />
+      <img alt="Email" src="./cards/dark/link-email.svg" width="24%" />
+    </picture>
+  </a>
+</p>
 
-### Frontend:
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=plastic&logo=react-router&logoColor=white)
-![Axios](https://img.shields.io/badge/Axios-5A29E4?style=plastic&logo=axios&logoColor=white)
+<!-- 09 / FOOTER: git push + Square Progress Bar + Everything up-to-date -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/footer.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./cards/light/footer.svg" />
+  <img alt="git push origin main — Everything up-to-date" src="./cards/dark/footer.svg" width="100%" />
+</picture>
 
-### Backend & Infra:
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white)
-![Zod](https://img.shields.io/badge/zod-%233068b7.svg?style=plastic&logo=zod&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=plastic&logo=cloudflare&logoColor=white)
-
-### Security & Tools:
-![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens)
-![OWASP](https://img.shields.io/badge/Zero--Trust%20%26%20OWASP-000000?style=plastic&logo=owasp&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=plastic&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white)
-
----
-
-## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Rajagopalrj001&theme=buefy&hide_border=true&include_all_commits=true&count_private=false)  
-![](https://github-readme-streak-stats.herokuapp.com/?user=Rajagopalrj001&theme=buefy&hide_border=true)  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Rajagopalrj001&theme=buefy&hide_border=true&include_all_commits=true&count_private=false&layout=compact)  
-
----
-
-## 🏆 GitHub Trophies:
-![](https://github-profile-trophy.vercel.app/?username=Rajagopalrj001&theme=vue&no-frame=false&no-bg=false&margin-w=4)  
-
----
-
-### ✍️ Random Dev Quote:
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)  
-
----
-
-## 🔍 Opportunity:
-**Open to Full-Stack Roles & Collaborations** — let’s connect and build fast, reliable, and security-hardened web software together! 🚀
+</div>
