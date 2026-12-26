@@ -1,7 +1,6 @@
 {
   "username": "Rajagopalrj001",
   "handle": "Rajagopal R",
-  "monogram": "RJ",
   "eyebrow": "FULL-STACK DEVELOPER · BACKEND · SECURITY BY DESIGN",
   "role": "Junior Web Developer @ Bonfring · Coimbatore, IN",
   "pills": ["React · Next.js", "Node.js · MongoDB", "OJS 3.5 · CSP / Helmet"],
@@ -27,7 +26,7 @@
     { "id": "portfolio", "label": "Portfolio Repo", "url": "https://github.com/Rajagopalrj001/Portfolio" },
     { "id": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/rajagopalrj" },
     { "id": "instagram", "label": "Instagram", "url": "https://www.instagram.com/rajaa.here/" },
-    { "id": "email", "label": "rajagopal0106@gmail.com", "url": "mailto:rajagopal0106@gmail.com" }
+    { "id": "email", "label": "rajagopalrj001@gmail.com", "url": "mailto:rajagopalrj001@gmail.com" }
   ],
   "sampleStats": {
     "commits": 420,

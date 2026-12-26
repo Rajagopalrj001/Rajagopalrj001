@@ -49,7 +49,7 @@
   <a href="https://github.com/Rajagopalrj001/Portfolio"><b>Portfolio</b></a> &nbsp;&middot;&nbsp;
   <a href="https://www.linkedin.com/in/rajagopalrj"><b>LinkedIn</b></a> &nbsp;&middot;&nbsp;
   <a href="https://www.instagram.com/rajaa.here/"><b>Instagram</b></a> &nbsp;&middot;&nbsp;
-  <a href="mailto:rajagopal0106@gmail.com"><b>rajagopal0106@gmail.com</b></a>
+  <a href="mailto:rajagopalrj001@gmail.com"><b>rajagopalrj001@gmail.com</b></a>
 </p>
 
 </div>

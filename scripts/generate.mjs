@@ -139,7 +139,7 @@ function wrap(w, h, t, styles, body) {
 </svg>`;
 }
 
-// 1. Minimal Editorial Hero (mirrors portfolio hero: lime highlight + concentric circles)
+// 1. Minimal Editorial Hero (mirrors portfolio hero: lime highlight, clean layout)
 function renderHero(t) {
   const w = 850;
   const h = 216;
@@ -153,29 +153,15 @@ function renderHero(t) {
     .join('');
 
   const styles = `
-    @keyframes ringPulse {
-      0%, 100% { transform: scale(1); opacity: 0.92; }
-      50% { transform: scale(1.035); opacity: 1; }
-    }
     @keyframes dotPulse {
       0%, 100% { opacity: 0.45; }
       50% { opacity: 1; }
     }
-    .r1 { transform-box: fill-box; transform-origin: center; animation: ringPulse 5.5s ease-in-out infinite; }
-    .r2 { transform-box: fill-box; transform-origin: center; animation: ringPulse 5.5s ease-in-out 0.4s infinite; }
-    .r3 { transform-box: fill-box; transform-origin: center; animation: ringPulse 5.5s ease-in-out 0.8s infinite; }
     .dot { animation: dotPulse 2.4s ease-in-out infinite; }
   `;
 
   const body = `
-    <!-- Right Editorial Concentric Rings + Monogram -->
-    <circle class="r3" cx="720" cy="108" r="88" fill="${t.rings[0]}" />
-    <circle class="r2" cx="720" cy="108" r="68" fill="${t.rings[1]}" />
-    <circle class="r1" cx="720" cy="108" r="50" fill="${t.rings[3]}" />
-    <circle cx="720" cy="108" r="34" fill="#10120E" stroke="${t.accent}" stroke-width="2" />
-    <text x="720" y="116" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="${t.accent}" letter-spacing="1">${esc(config.monogram)}</text>
-
-    <!-- Left Editorial Copy -->
+    <!-- Editorial Copy -->
     <rect class="dot" x="32" y="28" width="8" height="8" rx="2" fill="${t.accent}" />
     <text x="48" y="36" class="mono" font-size="10.5" font-weight="700" fill="${t.muted}" letter-spacing="1.1">${esc(config.eyebrow)}</text>
 
