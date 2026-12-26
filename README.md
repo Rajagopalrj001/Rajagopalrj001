@@ -31,7 +31,7 @@
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/Rajagopalrj001/Portfolio">
+      <a href="https://rajahere.vercel.app">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/project-2.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./cards/light/project-2.svg" />
@@ -46,7 +46,7 @@
 
 <!-- Minimal Connect Row -->
 <p align="center">
-  <a href="https://github.com/Rajagopalrj001/Portfolio"><b>Portfolio</b></a> &nbsp;&middot;&nbsp;
+  <a href="https://rajahere.vercel.app"><b>Portfolio</b></a> &nbsp;&middot;&nbsp;
   <a href="https://www.linkedin.com/in/rajagopalrj"><b>LinkedIn</b></a> &nbsp;&middot;&nbsp;
   <a href="https://www.instagram.com/rajaa.here/"><b>Instagram</b></a> &nbsp;&middot;&nbsp;
   <a href="mailto:rajagopalrj001@gmail.com"><b>rajagopalrj001@gmail.com</b></a>

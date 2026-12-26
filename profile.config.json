@@ -19,11 +19,11 @@
       "desc": "Full-stack hotel operations system with 4-role RBAC & MongoDB.",
       "tech": "React 19 · Node.js · MongoDB · Zod",
       "cta": "PORTFOLIO ↗",
-      "url": "https://github.com/Rajagopalrj001/Portfolio"
+      "url": "https://rajahere.vercel.app"
     }
   ],
   "links": [
-    { "id": "portfolio", "label": "Portfolio Repo", "url": "https://github.com/Rajagopalrj001/Portfolio" },
+    { "id": "portfolio", "label": "Portfolio", "url": "https://rajahere.vercel.app" },
     { "id": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/rajagopalrj" },
     { "id": "instagram", "label": "Instagram", "url": "https://www.instagram.com/rajaa.here/" },
     { "id": "email", "label": "rajagopalrj001@gmail.com", "url": "mailto:rajagopalrj001@gmail.com" }
