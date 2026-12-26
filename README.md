@@ -1,42 +1,26 @@
 <div align="center">
 
-<!-- Editorial Hero -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/hero.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./cards/light/hero.svg" />
-  <img alt="Rajagopal R — Full-Stack Developer" src="./cards/dark/hero.svg" width="100%" />
-</picture>
+<!-- Editorial Hero (Light Theme) -->
+<img alt="Rajagopal R — Full-Stack Developer" src="./cards/light/hero.svg" width="100%" />
 
-<br />
+<br /><br />
 
-<!-- Live GitHub Snapshot + Top Languages -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/metrics.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./cards/light/metrics.svg" />
-  <img alt="GitHub Metrics & Languages" src="./cards/dark/metrics.svg" width="100%" />
-</picture>
+<!-- Live GitHub Snapshot + Top Languages (Light Theme) -->
+<img alt="GitHub Metrics & Languages" src="./cards/light/metrics.svg" width="100%" />
 
-<br />
+<br /><br />
 
-<!-- Selected Work (2 Featured Cards) -->
+<!-- Selected Work (2 Featured Cards — Light Theme) -->
 <table>
   <tr>
     <td width="50%" align="center">
       <a href="https://pic-aura-ai.netlify.app/">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/project-1.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./cards/light/project-1.svg" />
-          <img alt="01 PicAura AI" src="./cards/dark/project-1.svg" width="100%" />
-        </picture>
+        <img alt="01 PicAura AI" src="./cards/light/project-1.svg" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
       <a href="https://rajahere.vercel.app">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./cards/dark/project-2.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./cards/light/project-2.svg" />
-          <img alt="02 Leyercaud" src="./cards/dark/project-2.svg" width="100%" />
-        </picture>
+        <img alt="02 Leyercaud" src="./cards/light/project-2.svg" width="100%" />
       </a>
     </td>
   </tr>
