@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="216" viewBox="0 0 850 216" fill="none">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    
+    @keyframes ringPulse {
+      0%, 100% { transform: scale(1); opacity: 0.92; }
+      50% { transform: scale(1.035); opacity: 1; }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    .r1 { transform-box: fill-box; transform-origin: center; animation: ringPulse 5.5s ease-in-out infinite; }
+    .r2 { transform-box: fill-box; transform-origin: center; animation: ringPulse 5.5s ease-in-out 0.4s infinite; }
+    .r3 { transform-box: fill-box; transform-origin: center; animation: ringPulse 5.5s ease-in-out 0.8s infinite; }
+    .dot { animation: dotPulse 2.4s ease-in-out infinite; }
+  
+  </style>
+  <rect x="0.5" y="0.5" width="849" height="215" rx="18" fill="#10120E" stroke="#242A20" />
+  
+    <!-- Right Editorial Concentric Rings + Monogram -->
+    <circle class="r3" cx="720" cy="108" r="88" fill="#181D15" />
+    <circle class="r2" cx="720" cy="108" r="68" fill="#1E251A" />
+    <circle class="r1" cx="720" cy="108" r="50" fill="#3E5218" />
+    <circle cx="720" cy="108" r="34" fill="#10120E" stroke="#BAEE0E" stroke-width="2" />
+    <text x="720" y="116" text-anchor="middle" class="sans" font-size="22" font-weight="800" fill="#BAEE0E" letter-spacing="1">RJ</text>
+
+    <!-- Left Editorial Copy -->
+    <rect class="dot" x="32" y="28" width="8" height="8" rx="2" fill="#BAEE0E" />
+    <text x="48" y="36" class="mono" font-size="10.5" font-weight="700" fill="#949C8E" letter-spacing="1.1">FULL-STACK DEVELOPER · BACKEND · SECURITY BY DESIGN</text>
+
+    <text x="32" y="76" class="sans" font-size="30" font-weight="800" fill="#F4F6F0" letter-spacing="-0.6">Building fast,</text>
+    <rect x="30" y="86" width="132" height="36" rx="8" fill="#BAEE0E" />
+    <text x="96" y="113" text-anchor="middle" class="sans" font-size="29" font-weight="800" fill="#0F110D" letter-spacing="-0.6">reliable</text>
+    <text x="174" y="113" class="sans" font-size="30" font-weight="800" fill="#F4F6F0" letter-spacing="-0.6">web software.</text>
+
+    <text x="32" y="146" class="sans" font-size="13.5" fill="#949C8E">Rajagopal R  ·  Junior Web Developer @ Bonfring · Coimbatore, IN</text>
+    
+        <rect x="32" y="164" width="158" height="28" rx="14" fill="#161A13" stroke="#242A20" />
+        <text x="111" y="182" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#F4F6F0">React · Next.js</text>
+        <rect x="200" y="164" width="158" height="28" rx="14" fill="#161A13" stroke="#242A20" />
+        <text x="279" y="182" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#F4F6F0">Node.js · MongoDB</text>
+        <rect x="368" y="164" width="158" height="28" rx="14" fill="#161A13" stroke="#242A20" />
+        <text x="447" y="182" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" fill="#F4F6F0">OJS 3.5 · CSP / Helmet</text>
+  
+</svg>
